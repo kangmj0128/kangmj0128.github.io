@@ -16,7 +16,7 @@ description: Minjun (MJ) Kang, Ph.D., co-founder and Chief Scientific Officer at
       <figcaption>Singapore · Seoul · San Francisco</figcaption>
     </figure>
     <div class="mj-bio">
-      <p>I study how molecules interact with receptors to shape what we taste and smell.</p>
+      <p>I lead scientific research at Noah’s Farm, where we combine AI and receptor biology to design new flavor molecules.</p>
       <p>At Noah’s Farm, I lead the development of N-Palette, a generative AI model that designs new flavor molecules. Our team tests these designs in the lab to understand how molecular structure translates into flavor.</p>
       <p>My background is in medical research at Seoul National University Hospital, where I studied cardiac regeneration and how a receptor called latrophilin-2 helps heart muscle cells stay connected.</p>
     </div>
