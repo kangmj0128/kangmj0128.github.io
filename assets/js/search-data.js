@@ -4,38 +4,38 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-research",
-          title: "research",
-          description: "Publications, research interests, and academic activities.",
+          title: "Research",
+          description: "Minjun Kang’s work on receptor biology, cardiovascular regeneration and generative AI for molecular discovery.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-cv",
-          title: "cv",
-          description: "My full CV. You can also download the PDF.",
+          title: "CV",
+          description: "Professional experience, education, honors and selected publications of Minjun Kang, Ph.D.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-interview",
-          title: "interview",
-          description: "Selected interview.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/interview/";
-          },
-        },{id: "nav-press",
-          title: "press",
-          description: "Press releases, interviews, and media coverage.",
+        },{id: "nav-media",
+          title: "Media",
+          description: "Press coverage and interviews on Noah’s Farm, cardiovascular research at SNUH and projects at Seoul National University.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/press/";
+          },
+        },{id: "nav-ventures",
+          title: "Ventures",
+          description: "My work at Noah’s Farm and ALTERNATE in flavor discovery and cultivated meat.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ventures/";
           },
         },{id: "post-a-post-with-plotly-js",
         

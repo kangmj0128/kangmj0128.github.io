@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://kangwg0128-123.github.io/sitemap.xml
+Sitemap: https://kangmj0128.github.io/sitemap.xml
