@@ -7,7 +7,20 @@ nav: true
 nav_order: 5
 ---
 
-## 2025
+## Noah's Farm
+
+### 2026
+
+**AI Recreates Blueberry Flavor; Noah's Farm Targets Sugar Substitute**  
+_Seoul Economic Daily_ · December 21, 2026
+
+Noah's Farm used AI to design a molecule that recreates blueberry flavor. The team is now using the same approach to search for sugar substitutes.
+
+[Read more →](https://en.sedaily.com/business/2026/12/21/ai-recreates-blueberry-flavor-noahs-farm-targets-sugar)
+
+---
+
+### 2025
 
 **Noah's Farm Pre-Seed Round**
 
@@ -16,6 +29,10 @@ Noah's Farm — a Singapore-based generative AI startup co-founded by **YJ Jang*
 [Read more →](https://biz.chosun.com/en/en-it/2025/10/20/UZTFMQLD2ZD5VJ4JHJZDHD4DWY)
 
 ---
+
+## Seoul National University Hospital (SNUH)
+
+### 2025
 
 **Korea National R&D Top 100**  
 *Elucidating the Pathogenic Mechanisms of Dilated Cardiomyopathy: Establishing a Foundational Platform Technology for the Development of Therapeutics for Refractory Heart Failure.*  
@@ -32,7 +49,7 @@ Ministry of Health and Welfare, Korea Health Industry Development Institute (KHI
 
 ---
 
-## 2024
+### 2024
 
 **Identification of a Novel Mechanism**  
 *SNUH team identifies mechanism for dilated cardiomyopathy.*  
@@ -40,7 +57,9 @@ Ministry of Health and Welfare, Korea Health Industry Development Institute (KHI
 
 ---
 
-## 2022
+## Seoul National University (SNU)
+
+### 2022
 
 **National Development Project Finalist — Cultured Meat**
 
