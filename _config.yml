@@ -3,13 +3,13 @@
 # -----------------------------------------------------------------------------
 
 title: blank
-first_name: Minjun(MJ)
+first_name: Minjun (MJ)
 middle_name:
 last_name: "Kang, Ph.D."
 contact_note: >
   The best way to reach me is via email at mj@noahs-farm.xyz.
 description: >
-  Personal website of Minjun Kang — Co-Founder & CSO(Science) at Noah's Farm (Singapore), Ph.D.(2027)in Medicine at Seoul National University. Researcher in GPCR biology, generative AI for drug discovery, and AI for science.
+  Minjun (MJ) Kang, Ph.D. Co-Founder and Chief Scientific Officer at Noah’s Farm. Medical research, receptor biology and AI for flavor discovery.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -17,7 +17,7 @@ keywords: Minjun Kang, Noah's Farm, GPCR, generative AI, cardiovascular, drug di
 lang: en
 icon: 🧬
 
-url: https://kangwg0128-123.github.io
+url: https://kangmj0128.github.io
 baseurl:
 last_updated: false
 impressum_path:
@@ -43,7 +43,7 @@ external_services:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
@@ -340,7 +340,7 @@ enable_darkmode: true
 enable_navbar_social: false
 enable_project_categories: true
 enable_medium_zoom: true
-enable_progressbar: true
+enable_progressbar: false
 enable_video_embedding: false
 
 # -----------------------------------------------------------------------------
