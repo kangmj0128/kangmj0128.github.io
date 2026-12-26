@@ -86,6 +86,6 @@ description: Professional experience, education, honors and selected publication
     <h2>Academic service</h2>
     <div class="mj-item"><h3>Invited grant reviewer</h3><p>Foundation for Food &amp; Agriculture Research (FFAR)</p></div>
     <div class="mj-item"><h3>Peer reviewer</h3><p>Springer Nature journals in medicine, food science and nutrition</p></div>
-    <div class="mj-item"><h3>Memberships</h3><p>American Heart Association · International Society for Stem Cell Research · Association for Chemoreception Sciences</p></div>
+    <div class="mj-item"><h3>Memberships</h3><p>American Heart Association · International Society for Stem Cell Research</p></div>
   </section>
 </article>
