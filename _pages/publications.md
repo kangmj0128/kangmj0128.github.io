@@ -66,6 +66,5 @@ description: Minjun Kang’s work on receptor biology, cardiovascular regenerati
     <h2>Memberships</h2>
     <div class="mj-item mj-logo"><img src="/assets/img/logos/aha.png" alt="" loading="lazy"><div><h3>American Heart Association</h3><p>Professional member · <a href="https://www.ahajournals.org/doi/10.1161/RES.0000000000000700">AHA publication ↗</a></p></div></div>
     <div class="mj-item mj-logo"><img src="/assets/img/logos/isscr.png" alt="" loading="lazy"><div><h3>International Society for Stem Cell Research</h3><p>Member</p></div></div>
-    <div class="mj-item"><h3>Association for Chemoreception Sciences</h3><p>Member</p></div>
   </section>
 </article>
