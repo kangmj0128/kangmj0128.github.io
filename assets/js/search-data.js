@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Professional experience, education, honors and selected publications of Minjun Kang, Ph.D.",
+          description: "Professional experience, honors and selected publications of Minjun Kang, Ph.D.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
