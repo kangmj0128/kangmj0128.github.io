@@ -20,8 +20,8 @@ description: Press coverage and interviews on Noah’s Farm, cardiovascular rese
     <div class="mj-story">
       <div class="mj-source"><span class="mj-year">2026</span>Seoul Economic Daily<br>December 21</div>
       <div>
-        <h3><a href="https://en.sedaily.com/business/2026/12/21/ai-recreates-blueberry-flavor-noahs-farm-targets-sugar">AI Recreates Blueberry Flavor; Noah’s Farm Targets Sugar Substitute</a></h3>
-        <p>How our team used AI to design a molecule that recreates blueberry flavor and began applying the same approach to sugar substitutes.</p>
+        <h3><a href="https://en.sedaily.com/business/2026/12/21/ai-recreates-blueberry-flavor-noahs-farm-targets-sugar">Noah’s Farm valued at about ₩100 billion in seed round</a></h3>
+        <p>The investment will help Noah’s Farm develop new flavor molecules and improve its AI platform for flavor design.</p>
       </div>
     </div>
     <div class="mj-story">
