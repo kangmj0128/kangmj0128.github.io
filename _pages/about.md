@@ -12,7 +12,7 @@ description: Minjun (MJ) Kang, Ph.D., co-founder and Chief Scientific Officer at
       <p class="mj-role">Co-Founder &amp; Chief Scientific Officer at <a href="https://noahs-farm.xyz/">Noah’s Farm</a></p>
     </div>
     <figure class="mj-portrait">
-      <img src="/assets/img/prof_pic.jpg" alt="Minjun Kang" fetchpriority="high">
+      <img src="/assets/img/minjun-kang.png" width="1254" height="1254" alt="Minjun Kang" fetchpriority="high">
       <figcaption>Singapore · Seoul · San Francisco</figcaption>
     </figure>
     <div class="mj-bio">
