@@ -1,38 +1,31 @@
 ---
-layout: about
-title: about
+layout: default
+title: About
 permalink: /
-subtitle: Co-Founder & Chief Scientific Officer at <a href='https://noahs-farm.xyz/'>Noah's Farm Pte. Ltd.</a> · Seoul National University
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false
-  more_info: >
-    <p>🇸🇬 Singapore (HQ)</p>
-    <p>🇰🇷 Seoul · 🇺🇸 San Francisco</p>
-    <p>✉️ mj@noahs-farm.xyz</p>
-
-selected_papers: false
-social: true
-
-announcements:
-  enabled: false
-
-latest_posts:
-  enabled: false
+description: Minjun (MJ) Kang, Ph.D., co-founder and Chief Scientific Officer at Noah’s Farm. Receptor biology, medical research and AI for flavor discovery.
 ---
 
-I am a scientist and entrepreneur working at the intersection of **generative AI, physics, chemistry, and biology**.
-
-As Co-Founder and Chief Scientific Officer of [Noah's Farm](https://noahs-farm.xyz/), I lead the development of *N-Palette* — a proprietary generative AI system that designs novel flavor molecules at the chemical level.
-
-My research integrates **physical, chemical, and biological principles** through generative AI, with applications in **GPCR ligand discovery**, cardiovascular regeneration, and stem cell–based therapeutics. Selected as **Top 5 Medical R&D in Korea** (KHIDI, 2025) and **National R&D Excellence Top 100** (MSIT, 2025).
-
-<style>
-.profile img {
-  max-width: 220px !important;
-  width: 220px !important;
-  height: auto !important;
-}
-</style>
+<article class="mj mj-home">
+  <div class="mj-intro">
+    <div class="mj-identity">
+      <h1>Minjun (MJ) Kang<span class="mj-degree">, Ph.D.</span></h1>
+      <p class="mj-role">Co-Founder &amp; Chief Scientific Officer at <a href="https://noahs-farm.xyz/">Noah’s Farm</a></p>
+    </div>
+    <figure class="mj-portrait">
+      <img src="/assets/img/prof_pic.jpg" alt="Minjun Kang" fetchpriority="high">
+      <figcaption>Singapore · Seoul · San Francisco</figcaption>
+    </figure>
+    <div class="mj-bio">
+      <p>I study how molecules interact with receptors to shape what we taste and smell.</p>
+      <p>At Noah’s Farm, I lead the development of N-Palette, a generative AI model that designs new flavor molecules. Our team tests these designs in the lab to understand how molecular structure translates into flavor.</p>
+      <p>My background is in medical research at Seoul National University Hospital, where I studied cardiac regeneration and how a receptor called latrophilin-2 helps heart muscle cells stay connected.</p>
+    </div>
+  </div>
+  <nav class="mj-links mj-contact" aria-label="Research and contact">
+    <a href="/publications/">Research <span aria-hidden="true">→</span></a>
+    <a href="/assets/pdf/CV_Minjun%20Kang.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+    <a href="https://scholar.google.com/citations?user=FlTHMC0AAAAJ&amp;hl=en&amp;oi=ao">Google Scholar <span aria-hidden="true">↗</span></a>
+    <a href="https://sg.linkedin.com/in/kangmj0128/en">LinkedIn <span aria-hidden="true">↗</span></a>
+    <a class="mj-email" href="mailto:mj@noahs-farm.xyz">mj@noahs-farm.xyz</a>
+  </nav>
+</article>

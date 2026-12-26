@@ -1,75 +1,71 @@
 ---
-layout: page
+layout: default
+title: Research
 permalink: /publications/
-title: research
-description: Publications, research interests, and academic activities.
 nav: true
 nav_order: 2
+description: Minjun Kang’s work on receptor biology, cardiovascular regeneration and generative AI for molecular discovery.
 ---
 
-## Research Interests
-
-- GPCR biology and ligand discovery
-- Cardiovascular regeneration and molecular signaling
-- Generative AI models for medicine and beyond
-- Translational applications of stem cell and AI-based therapeutics
-
----
-
-## Academic Activities
-
-#### Reviewer
-
-<table style="width: 100%; border-collapse: collapse; border: 1px solid var(--global-divider-color, #e0e0e0); border-radius: 8px; overflow: hidden; margin-bottom: 1.5rem;">
-  <tr style="border-bottom: 1px solid var(--global-divider-color, #e0e0e0);">
-    <td style="width: 110px; vertical-align: middle; padding: 1rem; text-align: center; border-left: 4px solid #b509ac; background-color: rgba(181, 9, 172, 0.08);">
-      <img src="/assets/img/logos/ffar.png" alt="FFAR" style="width: 80px; height: auto;">
-    </td>
-    <td style="vertical-align: middle; padding: 1rem; background-color: rgba(181, 9, 172, 0.08);">
-      <strong style="font-size: 1.05em;">Foundation for Food and Agriculture Research (FFAR), USDA</strong><br>
-      <em>Invited Grant Reviewer</em>
-    </td>
-  </tr>
-  <tr>
-    <td style="width: 110px; vertical-align: middle; padding: 1rem; text-align: center; background-color: rgba(128, 128, 128, 0.05);">
-      <img src="/assets/img/logos/springer.png" alt="Springer Nature" style="width: 80px; height: auto;">
-    </td>
-    <td style="vertical-align: middle; padding: 1rem;">
-      <strong>Springer Nature (Q1)</strong><br>
-      <em>Medicine</em>: Scientific Reports · BMC Medicine · <span style="color: var(--global-text-color-light);">+5 journals</span><br>
-      <em>Food & Nutrition</em>: npj Science of Food · European Journal of Nutrition · <span style="color: var(--global-text-color-light);">+4 journals</span>
-    </td>
-  </tr>
-</table>
-
-#### Memberships
-
-<table style="width: 100%; border-collapse: collapse; border: 1px solid var(--global-divider-color, #e0e0e0); border-radius: 8px; overflow: hidden;">
-  <tr style="border-bottom: 1px solid var(--global-divider-color, #e0e0e0);">
-    <td style="width: 110px; vertical-align: middle; padding: 1rem; text-align: center; border-left: 4px solid #b509ac; background-color: rgba(181, 9, 172, 0.08);">
-      <img src="/assets/img/logos/aha.png" alt="AHA" style="width: 70px; height: auto;">
-    </td>
-    <td style="vertical-align: middle; padding: 1rem; background-color: rgba(181, 9, 172, 0.08);">
-      <strong style="font-size: 1.05em;">American Heart Association (AHA)</strong> — <em><span style="color: #b509ac; font-weight: bold;">Professional</span> Member</em><br>
-      <a href="https://www.ahajournals.org/doi/10.1161/RES.0000000000000700" target="_blank" style="display: inline-block; margin-top: 0.4rem; padding: 3px 10px; background-color: #b509ac; color: white; font-size: 0.8em; border-radius: 4px; text-decoration: none; font-weight: bold;">🔗 링크</a>
-    </td>
-  </tr>
-  <tr>
-    <td style="width: 110px; vertical-align: middle; padding: 1rem; text-align: center; background-color: rgba(128, 128, 128, 0.05);">
-      <img src="/assets/img/logos/isscr.png" alt="ISSCR" style="width: 70px; height: auto;">
-    </td>
-    <td style="vertical-align: middle; padding: 1rem;">
-      <strong>International Society for Stem Cell Research (ISSCR)</strong> — <em>Member</em>
-    </td>
-  </tr>
-</table>
-
----
-
-## Publications
-
-{% include bib_search.liquid %}
-
-<div class="publications">
-{% bibliography %}
-</div>
+<article class="mj mj-research">
+  <header class="mj-head">
+    <h1>Research</h1>
+    <p class="mj-lead">How do receptors translate molecular signals into changes we can observe? I’ve studied this question in heart muscle cells and now explore it through taste and smell.</p>
+    <nav class="mj-links" aria-label="Research profiles">
+      <a href="https://scholar.google.com/citations?user=FlTHMC0AAAAJ&amp;hl=en&amp;oi=ao">Google Scholar ↗</a>
+      <a href="https://orcid.org/0000-0002-3754-2917">ORCID ↗</a>
+    </nav>
+  </header>
+  <section class="mj-feature" id="latrophilin">
+    <a href="https://doi.org/10.1161/CIRCRESAHA.124.324670" aria-label="Open the Circulation Research paper"><img src="/assets/img/publication_preview/circ_res.png" width="1038" height="1402" alt="Circulation Research journal cover"></a>
+    <div>
+      <p class="mj-label">Circulation Research · 2024 · First author</p>
+      <h2>How latrophilin-2 keeps heart muscle cells connected</h2>
+      <p>We found that losing this receptor in mouse heart muscle cells impaired mitochondrial function and weakened the junctions between cells, leading to dilated cardiomyopathy.</p>
+      <nav class="mj-links" aria-label="Featured study">
+        <a href="https://doi.org/10.1161/CIRCRESAHA.124.324670">Read the paper ↗</a>
+        <a href="/press/#interviews">BRIC interview →</a>
+      </nav>
+    </div>
+  </section>
+  <section id="publications">
+    <h2>Publications</h2>
+    {% include bib_search.liquid %}
+    <div class="publications">
+      {% bibliography %}
+    </div>
+  </section>
+  <section id="recognition">
+    <h2>Research recognition</h2>
+    <div class="mj-item">
+      <div class="mj-split"><h3>Seoul National University Hospital</h3><span class="mj-date">2025</span></div>
+      <p>Our team’s work on dilated cardiomyopathy was selected for Korea’s National R&amp;D Top 100 and Top 5 Medical R&amp;D.</p>
+      <a class="mj-more" href="/press/#snuh">View the announcements →</a>
+    </div>
+  </section>
+  <section id="academic-service">
+    <h2>Academic service</h2>
+    <div class="mj-item mj-logo">
+      <img src="/assets/img/logos/ffar.png" alt="" loading="lazy">
+      <div><h3>Foundation for Food &amp; Agriculture Research</h3><p>Invited grant reviewer</p></div>
+    </div>
+    <div class="mj-item mj-logo">
+      <img src="/assets/img/logos/springer.png" alt="" loading="lazy">
+      <div>
+        <h3>Springer Nature</h3>
+        <p>Peer reviewer in medicine, food science and nutrition</p>
+        <details>
+          <summary>Journals</summary>
+          <p><em>Scientific Reports</em>, <em>BMC Medicine</em>, <em>European Journal of Medical Research</em>, <em>BMC Health Services Research</em>, <em>BMC Endocrine Disorders</em>, <em>BMC Pregnancy and Childbirth</em> and <em>BMC Geriatrics</em>.</p>
+          <p><em>npj Science of Food</em>, <em>European Journal of Nutrition</em>, <em>Nutrition Journal</em>, <em>Nutrition &amp; Metabolism</em>, <em>BMC Nutrition</em> and <em>Discover Food</em>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="memberships">
+    <h2>Memberships</h2>
+    <div class="mj-item mj-logo"><img src="/assets/img/logos/aha.png" alt="" loading="lazy"><div><h3>American Heart Association</h3><p>Professional member · <a href="https://www.ahajournals.org/doi/10.1161/RES.0000000000000700">AHA publication ↗</a></p></div></div>
+    <div class="mj-item mj-logo"><img src="/assets/img/logos/isscr.png" alt="" loading="lazy"><div><h3>International Society for Stem Cell Research</h3><p>Member</p></div></div>
+    <div class="mj-item"><h3>Association for Chemoreception Sciences</h3><p>Member</p></div>
+  </section>
+</article>
