@@ -4,7 +4,7 @@ title: CV
 permalink: /cv/
 nav: true
 nav_order: 3
-description: Professional experience, education, honors and selected publications of Minjun Kang, Ph.D.
+description: Professional experience, honors and selected publications of Minjun Kang, Ph.D.
 ---
 
 <article class="mj mj-cv">
@@ -14,7 +14,6 @@ description: Professional experience, education, honors and selected publication
   </header>
   <nav class="mj-links mj-index" aria-label="CV sections">
     <a href="#experience">Experience</a>
-    <a href="#education">Education</a>
     <a href="#honors">Honors</a>
     <a href="#papers">Publications</a>
     <a href="#service">Academic service</a>
@@ -45,23 +44,6 @@ description: Professional experience, education, honors and selected publication
         <summary>Company focus</summary>
         <p>I founded ALTERNATE to explore how animal cell culture could be used to produce cultivated meat.</p>
       </details>
-    </div>
-  </section>
-  <section id="education">
-    <h2>Education</h2>
-    <div class="mj-item">
-      <div class="mj-split"><h3>Seoul National University</h3><span class="mj-date">2024 – 2027</span></div>
-      <p>Ph.D. in Medicine</p>
-      <p class="mj-note">Generative AI for the discovery of ligands targeting cardiac GPCRs</p>
-    </div>
-    <div class="mj-item">
-      <div class="mj-split"><h3>Seoul National University</h3><span class="mj-date">2020 – 2024</span></div>
-      <p>M.Sc. in Medicine</p>
-      <p class="mj-note">Valedictorian · Excellent Thesis Award</p>
-    </div>
-    <div class="mj-item">
-      <div class="mj-split"><h3>CHA University</h3><span class="mj-date">2012 – 2018</span></div>
-      <p>B.S. · Department of Bio Medicine</p>
     </div>
   </section>
   <section id="honors">
